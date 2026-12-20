@@ -31,24 +31,15 @@ const projects = [
   },
   {
     id: 4,
-    title: "Taskify",
+    title: "Public Complaint Tracker",
     description:
-      "A fast and responsive ToDo app built for everyday productivity.",
-    image: "/projects/project2.png",
-    tags: ["React", "TailwindCSS", "HTML", "JavaScript"],
-    demoUrl: "#",
-    githubUrl: "https://github.com/shahzadshamsher03/Taskify.git",
+      "Built a full-stack grievance management platform that enables citizens to report, track, and monitor complaints with real-time updates, location-based reporting, and secure evidence uploads.",
+    image: "/projects/pctracker.png",
+    tags: ["React.js","Node.js","Express.js", "MongoDB ","Socket.IO","Tailwind CSS","Cloudinary"],
+    demoUrl: "https://public-complain-tracker.vercel.app/",
+    githubUrl: "https://github.com/shahzadshamsher03/public-complain-tracker.git",
   },
-  {
-    id: 5,
-    title: "Weather App",
-    description:
-      "A weather app using live APIs to display temperature, humidity, and wind speed.",
-    image: "/projects/project3.png",
-    tags: ["React", "HTML", "CSS", "JavaScript", "REST APIs"],
-    demoUrl: "#",
-    githubUrl: "https://github.com/shahzadshamsher03/weatherapp.git",
-  },
+  
 
 ];
 
