@@ -34,7 +34,7 @@ const projects = [
     title: "Public Complaint Tracker",
     description:
       "Built a full-stack grievance management platform that enables citizens to report, track, and monitor complaints with real-time updates, location-based reporting, and secure evidence uploads.",
-    image: "/projects/pctracker.png",
+    image: "/projects/pctracker.jpeg",
     tags: ["React.js","Node.js","Express.js", "MongoDB ","Socket.IO","Tailwind CSS","Cloudinary"],
     demoUrl: "https://public-complain-tracker.vercel.app/",
     githubUrl: "https://github.com/shahzadshamsher03/public-complain-tracker.git",
