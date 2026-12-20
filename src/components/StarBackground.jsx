@@ -81,7 +81,7 @@ return (
             height: meteor.size * 2 + "px",
             left: meteor.x + "%",
             top: meteor.y + "%",
-            animationDelay: meteor.delay + "s",
+            animationDelay: meteor.delay,
             animationDuration: meteor.animationDuration + "s",
           }}
         />
