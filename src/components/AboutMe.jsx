@@ -30,7 +30,7 @@ export const AboutMe = () => {
               </a>
 
               <a
-                href="https://drive.google.com/file/d/1aj9SqW0-OCILmAkTBLtQrS_-bdGDFZ99/view?usp=sharing" target="_blank"
+                href="https://drive.google.com/file/d/1VyBrC_OCAW52GAiOtsXNH4dsu0HoiAcR/view?usp=sharing" target="_blank"
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
               >
                 Download CV
