@@ -20,7 +20,7 @@ export const HeroSection=()=>{
             </span>
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
+          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-3">
            I am a student full-stack developer with a strong passion for problem-solving and coding. I enjoy learning new technologies and applying them to build responsive, functional, and impactful web applications.
           </p>
 
